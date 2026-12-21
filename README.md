@@ -16,10 +16,10 @@ In [Web Studio](https://bunla-studio.app/studio.html?lang=en), open *Twin Echoes
 
 ### [FlowScope](https://github.com/budlion/flowscope)
 
-<a href="https://raw.githubusercontent.com/budlion/flowscope/60c240a978633c040788a57f3c47f1917402e8d3/Preview.png"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/flowscope/60c240a978633c040788a57f3c47f1917402e8d3/Preview.png" alt="FlowScope replaying a sample task with four agents, their messages and a timeline"></a>
+<a href="https://raw.githubusercontent.com/budlion/flowscope/4348ccbe9bb0cafa81cdf8ecb1e6fb775a2413ee/Motion.gif"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/flowscope/4348ccbe9bb0cafa81cdf8ecb1e6fb775a2413ee/Motion.gif" alt="Eight agents working on a search feature, with handoffs lighting up between them"></a>
 
-When a coding agent hands off a task, I want to know exactly what it asked the next agent to do. I built FlowScope so I could read that exchange without hunting through separate log files.
+When a coding agent hands off a task, I want to know what it asked for and what came back. I built FlowScope to follow those exchanges in Codex and Claude Code. Drag the timeline back to see which agents were still working when a test failed.
 
-It maps the conversations in local Codex and Claude Code sessions. Click an arrow to read the message, or drag the timeline back to see what happened just before it.
+In [FlowScope 3.0](https://github.com/budlion/flowscope/releases/tag/v3.0.0), I can leave a task running on my Mac and check it from my iPad. Pair a phone, tablet or browser with your own server for a read-only view. The recap shows what changed while you were away.
 
-The [offline demo](https://github.com/budlion/flowscope/releases/latest/download/Demo.html) uses sample data. Open the downloaded file in a browser and press <kbd>Space</kbd> to replay the session. The interface is in Chinese.
+Try the [offline demo](https://github.com/budlion/flowscope/releases/download/v3.0.0/Demo.html). Open the downloaded file in a browser and press <kbd>Space</kbd> to replay a sample session. The interface is in Chinese.
