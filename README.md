@@ -6,11 +6,13 @@ I’m a software developer in Singapore. If you’re here for the music, have a 
 
 ### [Bunla Studio](https://github.com/budlion/bunla-studio)
 
-<a href="https://raw.githubusercontent.com/budlion/bunla-studio/e6e31fd8b99895785b722c428641f341d66f85cc/docs/images/CandyPurple.png"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/bunla-studio/e6e31fd8b99895785b722c428641f341d66f85cc/docs/images/CandyPurple.png" alt="Bunla Studio showing a 16-bar arrangement and the playable piano keyboard"></a>
+<a href="https://raw.githubusercontent.com/budlion/bunla-studio/v3.2.2/docs/images/CandyPurple.png"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/bunla-studio/v3.2.2/docs/images/CandyPurple.png" alt="Bunla Studio showing a 16-bar arrangement and the playable piano keyboard"></a>
 
 Bunla is a music workstation for Mac, iPad and iPhone. To help people learn arranging by ear, I made two more versions of the Canon, one for [two electric guitars](https://bunla-studio.app/?lang=en&side=B&take=full) and one for [three violins](https://bunla-studio.app/?lang=en&side=C&take=full). Listen for the same eight bass notes underneath all three versions.
 
-In [Web Studio](https://bunla-studio.app/studio.html?lang=en), open *Twin Echoes* and solo the lead guitar. Bring the second guitar back in and listen for its reply. Then try recording a reply of your own.
+In [Web Studio](https://bunla-studio.app/studio.html?lang=en), open *Twin Echoes* and solo the lead guitar. Bring the second guitar back in and listen for its reply.
+
+Record your own reply with [Studio 3.2.2 on Mac](https://github.com/budlion/bunla-studio/releases/tag/v3.2.2). You can put a guitar, a vocal mic on a second interface and a backing app on separate tracks. [Watch the routing demo](https://bunla-studio.app/?lang=en#bunla-audio) or try the [Bunla Audio preview](https://github.com/budlion/bunla-studio/releases/tag/audio-v3.2.2-dev.6) to turn down a lesson while you play along.
 
 [Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Download for Mac](https://bunla-studio.app/?lang=en#download)
 
