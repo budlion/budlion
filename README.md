@@ -6,6 +6,8 @@ I’m a software developer in Singapore. If you’re here for the music, have a 
 
 ### [Bunla Studio](https://github.com/budlion/bunla-studio)
 
+<a href="https://raw.githubusercontent.com/budlion/bunla-studio/e6e31fd8b99895785b722c428641f341d66f85cc/docs/images/CandyPurple.png"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/bunla-studio/e6e31fd8b99895785b722c428641f341d66f85cc/docs/images/CandyPurple.png" alt="Bunla Studio showing a 16-bar arrangement and the playable piano keyboard"></a>
+
 Bunla is a music workstation for Mac, iPad and iPhone. To help people learn arranging by ear, I made two more versions of the Canon, one for [two electric guitars](https://bunla-studio.app/?lang=en&side=B&take=full) and one for [three violins](https://bunla-studio.app/?lang=en&side=C&take=full). Listen for the same eight bass notes underneath all three versions.
 
 In [Web Studio](https://bunla-studio.app/studio.html?lang=en), open *Twin Echoes* and solo the lead guitar. Bring the second guitar back in and listen for its reply. Then try recording a reply of your own.
@@ -13,6 +15,8 @@ In [Web Studio](https://bunla-studio.app/studio.html?lang=en), open *Twin Echoes
 [Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Download for Mac](https://bunla-studio.app/?lang=en#download)
 
 ### [FlowScope](https://github.com/budlion/flowscope)
+
+<a href="https://raw.githubusercontent.com/budlion/flowscope/60c240a978633c040788a57f3c47f1917402e8d3/Preview.png"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/flowscope/60c240a978633c040788a57f3c47f1917402e8d3/Preview.png" alt="FlowScope replaying a sample task with four agents, their messages and a timeline"></a>
 
 When a coding agent hands off a task, I want to know exactly what it asked the next agent to do. I built FlowScope so I could read that exchange without hunting through separate log files.
 
