@@ -25,3 +25,20 @@ When a coding agent hands off a task, I want to know what it asked for and what 
 In [FlowScope 3.0](https://github.com/budlion/flowscope/releases/tag/v3.0.0), I can leave a task running on my Mac and check it from my iPad. Pair a phone, tablet or browser with your own server for a read-only view. The recap shows what changed while you were away.
 
 Try the [offline demo](https://github.com/budlion/flowscope/releases/download/v3.0.0/Demo.html). Open the downloaded file in a browser and press <kbd>Space</kbd> to replay a sample session. The interface is in Chinese.
+
+### [Yijian · 弈间](https://github.com/budlion/yijian)
+
+<a href="https://raw.githubusercontent.com/budlion/budlion/main/yijian.jpg"><img align="right" width="38%" src="./yijian.jpg" alt="Six-player Chinese Checkers after 48 moves. Amber is up next, with one marble at the bottom tip of the board."></a>
+
+Yijian brings eight offline board games to Mac and iPad, including Go, Xiangqi and 3D chess. For Chinese Checkers, pass an iPad around the table with 2, 3, 4 or 6 players. If you’re playing solo, the computer takes the other seats.
+
+Look at [the board after move 48](https://raw.githubusercontent.com/budlion/budlion/main/yijian.jpg). Can you get the bottom amber marble to the center in four hops? You can jump over any color, even your own.
+
+<details>
+<summary>Show one route</summary>
+
+Hop up and left over amber, then up and right over teal. Keep going in that direction over indigo. Turn up and left over lilac to land in the center. All four hops count as one turn.
+
+</details>
+
+To play in a browser, [download Yijian 0.6.4](https://github.com/budlion/yijian/archive/ddf6b74a7a83b653c6c9d108ed49fe1d67bdff30.zip), unzip it and open `Web/index.html`. You can switch between English and Chinese in Settings.
