@@ -2,7 +2,7 @@
 
 ### Hi, I’m budlion
 
-I’m a software developer in Singapore. I build tools for making music, following coding agents and playing board games.
+I’m a software developer in Singapore. I build tools for making music, working with coding agents and playing board games.
 
 ### [Bunla](https://bunla-studio.app/?lang=en)
 
@@ -18,15 +18,13 @@ What happens to the same eight bass notes when you change the band? I arranged P
 
 [Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Mac releases](https://github.com/budlion/bunla-studio/releases) · [Source code](https://github.com/budlion/bunla-studio)
 
-### [FlowScope](https://github.com/budlion/flowscope)
+### [RelayComb](https://github.com/budlion/relaycomb)
 
-<a href="https://raw.githubusercontent.com/budlion/flowscope/4348ccbe9bb0cafa81cdf8ecb1e6fb775a2413ee/Motion.gif"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/flowscope/4348ccbe9bb0cafa81cdf8ecb1e6fb775a2413ee/Motion.gif" alt="Eight agents working on a search feature, with handoffs lighting up between them"></a>
+<a href="https://raw.githubusercontent.com/budlion/relaycomb/8b1625adff83e14780807157ed2a0a29dc218843/Motion.gif"><img align="right" width="38%" src="https://raw.githubusercontent.com/budlion/relaycomb/8b1625adff83e14780807157ed2a0a29dc218843/Motion.gif" alt="A RelayComb replay showing messages between eight agents on a honeycomb map"></a>
 
-When a coding agent hands off a task, I want to know what it asked for and what came back. I built FlowScope to follow those exchanges in Codex and Claude Code. Drag the timeline back to see which agents were still working when a test failed.
+When a test fails after a handoff, I want to see what the next agent actually received. In [RelayComb 5.9.0](https://github.com/budlion/relaycomb/releases/tag/v5.9.0), I can find an agent on the map, rewind to the failing step and read both sides of the exchange. [Download the offline demo](https://github.com/budlion/relaycomb/releases/download/v5.9.0/Demo.html) and press <kbd>Space</kbd> to replay a sample session.
 
-In [FlowScope 3.0](https://github.com/budlion/flowscope/releases/tag/v3.0.0), I can leave a task running on my Mac and check it from my iPad. Pair a phone, tablet or browser with your own server for a read-only view. The recap shows what changed while you were away.
-
-Try the [offline demo](https://github.com/budlion/flowscope/releases/download/v3.0.0/Demo.html). Open the downloaded file in a browser and press <kbd>Space</kbd> to replay a sample session. The interface is in Chinese.
+[RelayComb Team 6.0.0](https://github.com/budlion/relaycomb/releases/tag/team-v6.0.0) is a separate Mac app for coordinating work across Codex, Claude Code and Antigravity. Assign a task in chat, open the resulting prototype beside the conversation and compare conflicting recommendations against the original briefs. Try the [offline sample project](https://github.com/budlion/relaycomb/blob/main/docs/Team.md#english) without connecting a model.
 
 ### [Yijian · 弈间](https://github.com/budlion/yijian)
 
