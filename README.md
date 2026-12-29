@@ -2,21 +2,21 @@
 
 ### Hi, I’m budlion
 
-I’m a software developer in Singapore. If you’re here for the music, have a listen to [*Jiangyue*](https://bunla-studio.app/?lang=en&side=A&take=full). It’s my arrangement of Pachelbel’s *Canon in D* for guzheng, erhu and strings.
+I’m a software developer in Singapore. I build tools for making music, following coding agents and playing board games.
 
 ### [Bunla](https://bunla-studio.app/?lang=en)
 
-I built three music tools around the way I work. You can try each one on its own, or carry an effects board from one to the next.
+What happens to the same eight bass notes when you change the band? I arranged Pachelbel’s *Canon in D* for [guzheng and erhu](https://bunla-studio.app/?lang=en&side=A&take=full), [two electric guitars](https://bunla-studio.app/?lang=en&side=B&take=full) and [three violins](https://bunla-studio.app/?lang=en&side=C&take=full). You can open all three arrangements in Studio and take a part yourself.
 
-| | Try it | Mac release |
-| --- | --- | --- |
-| [**Bunla Studio**](https://github.com/budlion/bunla-studio) | [Open Web Studio](https://bunla-studio.app/studio.html?lang=en), solo a guitar in *Twin Echoes*, then bring the second guitar back to hear its reply. | [Studio 3.4.0](https://github.com/budlion/bunla-studio/releases/tag/v3.4.0) |
-| [**Bunla Audio**](https://bunla-studio.app/audio.html?lang=en) | Turn down a backing track, keep the click in your headphones and record just your guitar. Wire pedals in series or blend parallel paths. | [Audio 3.4.0](https://github.com/budlion/bunla-studio/releases/tag/audio-v3.4.0) |
-| [**Bunla Play**](https://bunla-studio.app/play.html?lang=en) | [Play in your browser](https://bunla-studio.app/play/?lang=en) with a computer keyboard or a MIDI controller. Pick from 40 sounds, open a score and follow along. | [Play 1.1.0](https://github.com/budlion/bunla-studio/releases/tag/play-v1.1.0) |
+| | Try it |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/public/assets/rabbit.png" width="32" alt=""> [**Studio**](https://github.com/budlion/bunla-studio) | [Open the arrangement](https://bunla-studio.app/studio.html?lang=en). Solo the first guitar in *Twin Echoes*, then bring the second one back to hear the reply. |
+| <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/play/icon.png" width="32" alt=""> [**Play**](https://bunla-studio.app/play.html?lang=en) | [Play in a browser](https://bunla-studio.app/play/?lang=en). Follow the notes in Live Score on your computer keyboard or a MIDI controller. |
+| <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/public/assets/audio.png" width="32" alt=""> [**Audio**](https://bunla-studio.app/audio.html?lang=en) | On Mac, keep the click in your headphones while recording only the guitar. Try two effects paths side by side. |
 
-I also arranged the Canon for [two electric guitars](https://bunla-studio.app/?lang=en&side=B&take=full) and [three violins](https://bunla-studio.app/?lang=en&side=C&take=full). Listen for the same eight bass notes across all three versions.
+**In development** · I’m bringing [nine workspaces into Studio](https://github.com/budlion/bunla-studio/pull/75). The [six new web tools](https://github.com/budlion/bunla-studio/pull/74) follow a session from the first take (Sketch) through rehearsal (Sessions and Set), recording (Remote), mix notes (Review) and a video clip (Reel).
 
-[Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Explore the source](https://github.com/budlion/bunla-studio)
+[Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Mac releases](https://github.com/budlion/bunla-studio/releases) · [Source code](https://github.com/budlion/bunla-studio)
 
 ### [FlowScope](https://github.com/budlion/flowscope)
 
