@@ -13,15 +13,15 @@ What happens to the same eight bass notes when you change the band? I arranged P
 | <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/public/assets/rabbit.png" width="32" alt=""> [**Studio**](https://github.com/budlion/bunla-studio) | [Open the arrangement](https://bunla-studio.app/studio.html?lang=en). Solo the first guitar in *Twin Echoes*, then bring the second one back to hear the reply. |
 | <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/play/icon.png" width="32" alt=""> [**Play**](https://bunla-studio.app/play.html?lang=en) | [Play in a browser](https://bunla-studio.app/play/?lang=en). Follow the notes in Live Score on your computer keyboard or a MIDI controller. |
 | <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/website/public/assets/audio.png" width="32" alt=""> [**Audio**](https://bunla-studio.app/audio.html?lang=en) | On Mac, keep the click in your headphones while recording only the guitar. Try two effects paths side by side. |
-| <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/Tempo/Web/icon.png" width="32" alt=""> [**Tempo**](https://github.com/budlion/bunla-studio/blob/main/Tempo/README.md) | [Start the metronome](https://bunla-studio.app/tempo/index.html). Try four bars with the click and two without. Can you land on the downbeat when it comes back? |
+| <img src="https://raw.githubusercontent.com/budlion/bunla-studio/main/Tempo/Web/icon.png" width="32" alt=""> [**Tempo**](https://bunla-studio.app/products/tempo.html?lang=en) | [Start the metronome](https://bunla-studio.app/tempo/index.html). Try four bars with the click and two without. Can you land on the downbeat when it comes back? |
 
-Use the [workspace switcher in Studio](https://github.com/budlion/bunla-studio/blob/main/docs/Studio-Workspaces.md) to keep an arrangement open while I work. The six companion tools also run on their own in a browser.
+In [Web Studio](https://bunla-studio.app/studio/?lang=en), open the workspace switcher and choose **Tempo** to practise without closing your arrangement. The six rehearsal tools below also work on their own in a browser.
 
 - Hum a phrase into [Sketch](https://bunla-studio.app/products/sketch.html?lang=en) and practice it with the band in [Sessions](https://bunla-studio.app/products/sessions.html?lang=en).
 - Plan your entrance in [Set](https://bunla-studio.app/products/set.html?lang=en) and start a take from your phone with [Remote](https://bunla-studio.app/products/remote.html?lang=en).
 - Compare two mixes in [Review](https://bunla-studio.app/products/review.html?lang=en) and turn the score into a video with [Reel](https://bunla-studio.app/products/reel.html?lang=en).
 
-[Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Mac releases](https://github.com/budlion/bunla-studio/releases) · [Source code](https://github.com/budlion/bunla-studio)
+[Play a duet](https://bunla-studio.app/duet.html?lang=en) · [Download for Mac · DMG](https://bunla-studio.app/?lang=en#download) · [Source code](https://github.com/budlion/bunla-studio)
 
 ### [RelayComb](https://github.com/budlion/relaycomb)
 
